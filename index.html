@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="BB Tracker" />
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="manifest" href="manifest.json" />
+  <title>BB Tracker • Target 55 kg</title>
+  <style>
+    :root {
+      --bg: #0F172A;
+      --card: #1E293B;
+      --card-2: #162032;
+      --border: #334155;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --cyan: #38BDF8;
+      --emerald: #34D399;
+      --purple: #A78BFA;
+      --amber: #FBBF24;
+      --danger: #EF4444;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      height: 100%;
+      overflow: hidden;
+    }
+    .app {
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--bg);
+    }
+    header {
+      padding: calc(12px + var(--safe-top)) 16px 12px;
+      border-bottom: 1px solid var(--card);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .title { font-size: 20px; font-weight: 700; margin: 0; letter-spacing: -0.3px; }
+    .subtitle { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--amber);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .toast {
+      position: fixed;
+      top: calc(14px + var(--safe-top));
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0284C7;
+      color: #fff;
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      z-index: 999;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      max-width: 90%;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show { opacity: 1; }
+    main {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 14px 16px 24px;
+    }
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #F1F5F9;
+      margin: 16px 0 8px;
+    }
+    .row { display: flex; gap: 8px; align-items: center; }
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); opacity: 0.88; }
+    .btn-primary { background: var(--cyan); color: #0F172A; flex: 1; }
+    .btn-secondary {
+      background: var(--card);
+      color: #E2E8F0;
+      border: 1px solid var(--border);
+      flex: 1;
+    }
+    .btn-emerald { background: var(--emerald); color: #0F172A; width: 100%; }
+    .btn-full { width: 100%; }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+    .stat-label { color: #CBD5E1; font-weight: 600; }
+    .stat-val { color: var(--text); font-weight: 700; }
+    .bar-track {
+      height: 8px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .slot-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      border-left: 3px solid #475569;
+    }
+    .slot-card.done { border-left-color: var(--emerald); }
+    .slot-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .slot-title { font-size: 14px; font-weight: 700; }
+    .slot-hint { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .plus-chip {
+      background: var(--bg);
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .logged-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: #CBD5E1;
+    }
+    .icon-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 16px;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+    .slot-total { color: var(--emerald); font-size: 11px; font-weight: 700; margin-top: 6px; }
+    .chips-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .chips-scroll::-webkit-scrollbar { display: none; }
+    .chips-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      background: var(--card);
+      color: #CBD5E1;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--cyan); border-color: var(--cyan); color: #0F172A; }
+    .chip.active-alt { background: var(--purple); border-color: var(--purple); color: #0F172A; }
+    .chip.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
+    .preset-card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .preset-card:active { opacity: 0.85; }
+    .preset-name { font-size: 13px; font-weight: 700; }
+    .preset-note { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .preset-meta { font-size: 11px; color: var(--emerald); font-weight: 600; margin-top: 4px; }
+    .add-circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--cyan);
+      color: #0F172A;
+      font-size: 20px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    input, textarea {
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    input:focus, textarea:focus { border-color: var(--cyan); }
+    .mb-8 { margin-bottom: 8px; }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .summary-box {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+    .summary-lbl { font-size: 10px; color: var(--muted); }
+    .summary-val { font-size: 18px; font-weight: 700; color: var(--cyan); margin-top: 4px; }
+    .history-row {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .info-note {
+      background: var(--card);
+      border-left: 3px solid var(--amber);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12px;
+      color: #CBD5E1;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .label { font-size: 13px; font-weight: 600; color: #E2E8F0; margin: 12px 0 8px; display: block; }
+    .label:first-child { margin-top: 0; }
+    .stepper { display: flex; align-items: center; gap: 14px; }
+    .step-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .step-val { font-size: 18px; font-weight: 700; color: var(--cyan); min-width: 78px; text-align: center; }
+    .energy-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+    .energy-btn {
+      padding: 10px 0;
+      border-radius: 10px;
+      background: var(--bg);
+      color: #CBD5E1;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .energy-btn.active { background: var(--cyan); border-color: var(--cyan); color: #0F172A; }
+    nav {
+      display: flex;
+      border-top: 1px solid var(--card);
+      background: var(--bg);
+      padding: 8px 6px calc(8px + var(--safe-bottom));
+      flex-shrink: 0;
+    }
+    .tab-btn {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #64748B;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 0;
+    }
+    .tab-btn.active { color: var(--cyan); }
+    .tab-icon { font-size: 19px; line-height: 1; }
+    .chart-wrap {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 12px;
+      margin-top: 10px;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11px;
+      color: #CBD5E1;
+      margin-bottom: 8px;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div id="toast" class="toast"></div>
+    <header>
+      <div>
+        <h1 class="title">BB Tracker</h1>
+        <div id="headerSub" class="subtitle">Target 55 kg</div>
+      </div>
+      <div class="badge">Bebas Udang • Tidak Pedas</div>
+    </header>
+
+    <main id="mainContent"></main>
+
+    <nav>
+      <button class="tab-btn active" data-tab="today"><span class="tab-icon">☀️</span><span>Hari Ini</span></button>
+      <button class="tab-btn" data-tab="add"><span class="tab-icon">➕</span><span>Tambah</span></button>
+      <button class="tab-btn" data-tab="progress"><span class="tab-icon">📈</span><span>Progres</span></button>
+      <button class="tab-btn" data-tab="health"><span class="tab-icon">🫀</span><span>Pantau</span></button>
+    </nav>
+  </div>
+
+  <input type="file" id="importInput" accept="application/json" class="hidden" />
+
+  <script>
+    const CONFIG = {
+      heightCm: 171,
+      startWeight: 51,
+      targetWeight: 55,
+      dailyKcalTarget: 2300,
+      dailyProteinTarget: 75,
+      dailyBudgetTarget: 60000,
+      dietBadge: 'Bebas Udang • Tidak Pedas'
+    };
+
+    const MEAL_SLOTS = [
+      { id: 'slot1', label: 'Makan Ringan 1', offsetHours: 0.5, targetKcal: 380, hint: 'Buka lambung setelah bangun' },
+      { id: 'slot2', label: 'Makan Utama 1', offsetHours: 4, targetKcal: 650, hint: 'Porsi penuh + protein utama' },
+      { id: 'slot3', label: 'Camilan Kalori', offsetHours: 8, targetKcal: 320, hint: 'Selingan cepat anti-ribet' },
+      { id: 'slot4', label: 'Makan Utama 2', offsetHours: 12, targetKcal: 620, hint: 'Makan besar kedua, non-pedas' },
+      { id: 'slot5', label: 'Camilan Malam', offsetHours: 15, targetKcal: 330, hint: 'Selesai ~3 jam sebelum tidur' }
+    ];
+
+    const DEFAULT_PRESETS = [
+      { id: 'f1', name: 'Bento UMM — Chicken Katsu', category: 'utama', kcal: 650, protein: 28, price: 15000, note: 'Minta tanpa saus pedas' },
+      { id: 'f2', name: 'Bento UMM — Chicken Teriyaki', category: 'utama', kcal: 620, protein: 29, price: 16000, note: 'Saus manis gurih, aman' },
+      { id: 'f3', name: 'RM Padang Sakato — Nasi + Ayam Pop', category: 'utama', kcal: 600, protein: 28, price: 16000, note: 'Tanpa sambal & kuah pedas' },
+      { id: 'f4', name: 'RM Padang Sakato — Ayam Goreng + Perkedel', category: 'utama', kcal: 680, protein: 27, price: 18000, note: 'Tanpa sambal, porsi nasi normal' },
+      { id: 'f5', name: 'Nasi + Telur Dadar + Sayur Bening', category: 'utama', kcal: 540, protein: 18, price: 13000, note: 'Pastikan dadar tanpa cabai' },
+      { id: 'f6', name: 'Nasi + Ikan Kembung/Tongkol Kecap', category: 'utama', kcal: 580, protein: 26, price: 15000, note: 'Non-udang, bumbu kecap manis' },
+      { id: 'f7', name: 'Soto Ayam Bening + Nasi', category: 'utama', kcal: 490, protein: 22, price: 12000, note: 'Tanpa sambal, hangat di perut' },
+      { id: 'f8', name: 'Nasi + Tempe & Tahu Kecap', category: 'utama', kcal: 480, protein: 18, price: 10000, note: 'Opsi hemat akhir bulan' },
+      { id: 'f9', name: 'Roti Tawar (2 lbr) + Selai Kacang + Pisang', category: 'stok', kcal: 400, protein: 11, price: 6000, note: 'Praktis saat buru-buru/begadang' },
+      { id: 'f10', name: 'Telur Rebus (2 butir)', category: 'stok', kcal: 155, protein: 12, price: 4500, note: 'Protein cepat, gampang ditelan' },
+      { id: 'f11', name: 'Oatmeal (4 sdm) + Susu Full Cream + Madu', category: 'stok', kcal: 310, protein: 10, price: 7000, note: 'Hangat & ringan buat malam' },
+      { id: 'f12', name: 'Kacang Tanah Panggang (1 genggam)', category: 'camilan', kcal: 180, protein: 7, price: 4000, note: 'Pilih varian original non-balado' },
+      { id: 'f13', name: 'Pisang Cavendish/Raja (2 buah)', category: 'camilan', kcal: 210, protein: 2, price: 4000, note: 'Cepat dicerna sebelum kelas' },
+      { id: 'f14', name: 'Bubur Kacang Hijau (1 mangkuk)', category: 'camilan', kcal: 290, protein: 10, price: 8000, note: 'Lembut saat badan lagi capek' },
+      { id: 'f15', name: 'Susu UHT Full Cream (250 ml)', category: 'minuman', kcal: 160, protein: 8, price: 6000, note: 'Stok kulkas/tas buat kejar kalori' },
+      { id: 'f16', name: 'Jus Alpukat + Susu', category: 'minuman', kcal: 320, protein: 6, price: 10000, note: 'Kalori cair padat, tanpa begah' }
+    ];
+
+    const SYMPTOMS = [
+      'Lemas berlebih',
+      'Nyeri punggung baru (area pen)',
+      'Sesak napas / batuk lama',
+      'Demam malam / keringat dingin',
+      'Mual / begah setelah makan'
+    ];
+
+    const STOOL_OPTIONS = [
+      { key: 'normal', label: 'Normal' },
+      { key: 'cair', label: 'Lembek/Cair' },
+      { key: 'keras', label: 'Keras' },
+      { key: 'belum', label: 'Belum' }
+    ];
+
+    const STORAGE_KEY = 'bb_tracker_pwa_v1';
+
+    function getTodayKey(d = new Date()) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function formatTime(d) {
+      return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+    }
+
+    function formatShortDate(key) {
+      const p = key.split('-');
+      return p.length === 3 ? `${p[2]}/${p[1]}` : key;
+    }
+
+    function formatRp(n) {
+      return 'Rp' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    function formatSlotTime(anchorIso, offsetHours) {
+      if (!anchorIso) return 'Set bangun dulu';
+      const t = new Date(new Date(anchorIso).getTime() + offsetHours * 3600 * 1000);
+      return formatTime(t);
+    }
+
+    function emptyDay(date) {
+      return {
+        date,
+        wakeAnchorIso: null,
+        meals: [],
+        health: { sleepHours: 6, energy: 3, stool: 'normal', symptoms: [], note: '' }
+      };
+    }
+
+    function loadState() {
+      const today = getTodayKey();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            days: parsed.days || {},
+            weights: Array.isArray(parsed.weights) && parsed.weights.length ? parsed.weights : [{ date: today, weight: CONFIG.startWeight }],
+            customPresets: Array.isArray(parsed.customPresets) ? parsed.customPresets : []
+          };
+        }
+      } catch (e) {}
+      return {
+        days: {},
+        weights: [{ date: today, weight: CONFIG.startWeight }],
+        customPresets: []
+      };
+    }
+
+    let store = loadState();
+    let currentTab = 'today';
+    let selectedSlotId = MEAL_SLOTS[0].id;
+    let filterCat = 'semua';
+    let toastTimer = null;
+
+    function saveStore() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+      } catch (e) {
+        showToast('Gagal menyimpan lokal. Pastikan mode privat Safari nonaktif.');
+      }
+    }
+
+    function getTodayData() {
+      const key = getTodayKey();
+      if (!store.days[key]) store.days[key] = emptyDay(key);
+      return store.days[key];
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+    }
+
+    function computeMA7(weights) {
+      const sorted = [...weights].sort((a, b) => a.date.localeCompare(b.date));
+      return sorted.map((item) => {
+        const end = new Date(item.date + 'T00:00:00').getTime();
+        const start = end - 6 * 24 * 3600 * 1000;
+        const win = sorted.filter((w) => {
+          const t = new Date(w.date + 'T00:00:00').getTime();
+          return t >= start && t <= end;
+        });
+        const avg = win.reduce((a, b) => a + b.weight, 0) / Math.max(1, win.length);
+        return { date: item.date, weight: item.weight, ma7: Number(avg.toFixed(2)) };
+      });
+    }
+
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function downloadIcsSchedule() {
+      const day = getTodayData();
+      if (!day.wakeAnchorIso) {
+        day.wakeAnchorIso = new Date().toISOString();
+        saveStore();
+      }
+      const baseMs = new Date(day.wakeAnchorIso).getTime();
+      const pad2 = (n) => String(n).padStart(2, '0');
+      const toIcsDate = (d) =>
+        `${d.getFullYear()}${pad2(d.getMonth() + 1)}${pad2(d.getDate())}T${pad2(d.getHours())}${pad2(d.getMinutes())}00`;
+
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//BB Tracker//Jadwal Makan Adaptif//ID'
+      ];
+
+      MEAL_SLOTS.forEach((slot) => {
+        const start = new Date(baseMs + slot.offsetHours * 3600 * 1000);
+        const end = new Date(start.getTime() + 25 * 60 * 1000);
+        lines.push(
+          'BEGIN:VEVENT',
+          `UID:bb-${day.date}-${slot.id}@bbtracker.local`,
+          `DTSTART:${toIcsDate(start)}`,
+          `DTEND:${toIcsDate(end)}`,
+          `SUMMARY:BB Tracker: ${slot.label} (~${slot.targetKcal} kkal)`,
+          `DESCRIPTION:${slot.hint} (Bebas udang & tidak pedas)`,
+          'BEGIN:VALARM',
+          'TRIGGER:-PT5M',
+          'ACTION:DISPLAY',
+          `DESCRIPTION:Waktunya ${slot.label}`,
+          'END:VALARM',
+          'END:VEVENT'
+        );
+      });
+      lines.push('END:VCALENDAR');
+
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `jadwal-makan-${day.date}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('File alarm .ics diunduh! Buka untuk masukkan ke Kalender iPhone.');
+      render();
+    }
+
+    function renderProgressBar(label, cur, target, textVal, color) {
+      const pct = Math.min(100, Math.round((cur / Math.max(1, target)) * 100));
+      return `
+        <div class="card">
+          <div class="stat-row">
+            <span class="stat-label">${label}</span>
+            <span class="stat-val">${textVal}</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${pct}%;background:${color}"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSvgChart(points) {
+      const recent = points.slice(-12);
+      if (!recent.length) {
+        return `<div class="chart-wrap" style="text-align:center;color:var(--muted);font-size:13px;">Belum ada data timbangan.</div>`;
+      }
+      const W = 340, H = 175, PL = 30, PR = 14, PT = 16, PB = 26;
+      const vals = recent.flatMap((p) => [p.weight, p.ma7]);
+      const minV = Math.min(...vals, CONFIG.targetWeight - 4) - 0.5;
+      const maxV = Math.max(...vals, CONFIG.targetWeight) + 0.5;
+      const span = Math.max(1, maxV - minV);
+      const xOf = (i) => recent.length === 1 ? (PL + W - PR) / 2 : PL + (i / (recent.length - 1)) * (W - PL - PR);
+      const yOf = (v) => H - PB - ((v - minV) / span) * (H - PT - PB);
+
+      const targetY = yOf(CONFIG.targetWeight);
+      const maPath = recent.map((p, i) => `${i === 0 ? 'M' : 'L'} ${xOf(i).toFixed(1)} ${yOf(p.ma7).toFixed(1)}`).join(' ');
+
+      let dots = '';
+      recent.forEach((p, i) => {
+        const x = xOf(i).toFixed(1);
+        const yRaw = yOf(p.weight).toFixed(1);
+        const yMa = yOf(p.ma7).toFixed(1);
+        dots += `<circle cx="${x}" cy="${yRaw}" r="3.5" fill="#94A3B8" />`;
+        dots += `<circle cx="${x}" cy="${yMa}" r="4.5" fill="#38BDF8" stroke="#0F172A" stroke-width="1.5" />`;
+        if (recent.length <= 7 || i % 2 === 0 || i === recent.length - 1) {
+          dots += `<text x="${x}" y="${H - 7}" fill="#94A3B8" font-size="9" text-anchor="middle">${formatShortDate(p.date)}</text>`;
+        }
+      });
+
+      return `
+        <div class="chart-wrap">
+          <div class="legend">
+            <span><i class="dot" style="background:#94A3B8"></i>Harian</span>
+            <span><i class="dot" style="background:#38BDF8"></i>Rata-rata 7 hari</span>
+            <span><i style="width:12px;height:2px;background:#34D399;display:inline-block"></i>Target ${CONFIG.targetWeight} kg</span>
+          </div>
+          <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;">
+            <line x1="${PL}" y1="${targetY.toFixed(1)}" x2="${W - PR}" y2="${targetY.toFixed(1)}" stroke="#34D399" stroke-width="1.2" stroke-dasharray="4 3" />
+            <text x="${W - PR}" y="${(targetY - 4).toFixed(1)}" fill="#34D399" font-size="9" text-anchor="end">${CONFIG.targetWeight} kg</text>
+            <text x="${PL - 4}" y="${(PT + 6).toFixed(1)}" fill="#64748B" font-size="9" text-anchor="end">${maxV.toFixed(0)}</text>
+            <text x="${PL - 4}" y="${(H - PB).toFixed(1)}" fill="#64748B" font-size="9" text-anchor="end">${minV.toFixed(0)}</text>
+            <line x1="${PL}" y1="${H - PB}" x2="${W - PR}" y2="${H - PB}" stroke="#334155" stroke-width="1" />
+            <path d="${maPath}" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            ${dots}
+          </svg>
+        </div>
+      `;
+    }
+
+    function renderToday() {
+      const day = getTodayData();
+      const totals = day.meals.reduce(
+        (acc, m) => ({ kcal: acc.kcal + m.kcal, protein: acc.protein + m.protein, price: acc.price + m.price }),
+        { kcal: 0, protein: 0, price: 0 }
+      );
+      const budgetColor = totals.price > CONFIG.dailyBudgetTarget ? '#F59E0B' : '#34D399';
+
+      let html = `
+        <div class="row" style="margin-bottom:12px;">
+          <button class="btn btn-primary" id="btnWake">☀️ ${day.wakeAnchorIso ? 'Bangun: ' + formatTime(new Date(day.wakeAnchorIso)) : 'Baru Bangun'}</button>
+          <button class="btn btn-secondary" id="btnIcs">🔔 Jadwal (.ics)</button>
+        </div>
+        ${renderProgressBar('Kalori', totals.kcal, CONFIG.dailyKcalTarget, `${totals.kcal} / ${CONFIG.dailyKcalTarget} kkal`, '#38BDF8')}
+        ${renderProgressBar('Protein', totals.protein, CONFIG.dailyProteinTarget, `${totals.protein} / ${CONFIG.dailyProteinTarget} g`, '#A78BFA')}
+        ${renderProgressBar('Bujet Makan', totals.price, CONFIG.dailyBudgetTarget, `${formatRp(totals.price)} / ${formatRp(CONFIG.dailyBudgetTarget)}`, budgetColor)}
+        <div class="section-title">Jadwal Makan Adaptif (5 Slot)</div>
+      `;
+
+      MEAL_SLOTS.forEach((slot) => {
+        const slotMeals = day.meals.filter((m) => m.slotId === slot.id);
+        const slotKcal = slotMeals.reduce((s, m) => s + m.kcal, 0);
+        html += `
+          <div class="slot-card ${slotMeals.length ? 'done' : ''}">
+            <div class="slot-header">
+              <div>
+                <div class="slot-title">${slot.label} • ${formatSlotTime(day.wakeAnchorIso, slot.offsetHours)}</div>
+                <div class="slot-hint">Target ~${slot.targetKcal} kkal • ${slot.hint}</div>
+              </div>
+              <button class="plus-chip" data-fill-slot="${slot.id}">+ Isi</button>
+            </div>
+            ${slotMeals.map((m) => `
+              <div class="logged-row">
+                <span>• ${esc(m.name)} (${m.kcal} kkal • ${formatRp(m.price)})</span>
+                <button class="icon-btn" data-del-meal="${m.id}" title="Hapus">✕</button>
+              </div>
+            `).join('')}
+            ${slotMeals.length ? `<div class="slot-total">Total slot: ${slotKcal} kkal</div>` : ''}
+          </div>
+        `;
+      });
+
+      return html;
+    }
+
+    function renderAdd() {
+      const allPresets = [...store.customPresets, ...DEFAULT_PRESETS];
+      const filtered = filterCat === 'semua' ? allPresets : allPresets.filter((p) => p.category === filterCat);
+
+      return `
+        <div class="section-title" style="margin-top:2px;">Pilih Slot Tujuan</div>
+        <div class="chips-scroll">
+          ${MEAL_SLOTS.map((s) => `<button class="chip ${selectedSlotId === s.id ? 'active' : ''}" data-slot="${s.id}">${s.label}</button>`).join('')}
+        </div>
+
+        <div class="section-title">Menu 1-Tap (Aman Non-Pedas & Bebas Udang)</div>
+        <div class="chips-scroll">
+          ${['semua', 'utama', 'stok', 'camilan', 'minuman'].map((c) => `<button class="chip ${filterCat === c ? 'active-alt' : ''}" data-cat="${c}">${c.toUpperCase()}</button>`).join('')}
+        </div>
+
+        ${filtered.map((p) => `
+          <div class="preset-card" data-preset="${p.id}">
+            <div>
+              <div class="preset-name">${esc(p.name)}</div>
+              <div class="preset-note">${esc(p.note)}</div>
+              <div class="preset-meta">${p.kcal} kkal • ${p.protein} g protein • ${formatRp(p.price)}</div>
+            </div>
+            <div class="add-circle">+</div>
+          </div>
+        `).join('')}
+
+        <div class="section-title">Input Menu Manual</div>
+        <div class="card">
+          <input id="mName" class="mb-8" placeholder="Nama makanan (bebas udang & tidak pedas)" />
+          <div class="row mb-8">
+            <input id="mKcal" type="number" inputmode="numeric" placeholder="Kalori" />
+            <input id="mProt" type="number" inputmode="numeric" placeholder="Protein (g)" />
+            <input id="mPrice" type="number" inputmode="numeric" placeholder="Harga (Rp)" />
+          </div>
+          <div class="row">
+            <button class="btn btn-primary" id="btnAddManual">Catat Sekarang</button>
+            <button class="btn btn-secondary" id="btnSavePreset">Simpan Preset</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderProgress() {
+      const points = computeMA7(store.weights);
+      const latest = points.length ? points[points.length - 1] : null;
+      const ma7 = latest ? latest.ma7 : CONFIG.startWeight;
+      const rem = Math.max(0, CONFIG.targetWeight - ma7);
+      const hM = CONFIG.heightCm / 100;
+      const bmi = (ma7 / (hM * hM)).toFixed(1);
+
+      return `
+        <div class="summary-grid">
+          <div class="summary-box">
+            <div class="summary-lbl">Rata-rata 7 Hr</div>
+            <div class="summary-val">${ma7.toFixed(1)} kg</div>
+          </div>
+          <div class="summary-box">
+            <div class="summary-lbl">Sisa ke 55 kg</div>
+            <div class="summary-val" style="color:var(--emerald)">${rem.toFixed(1)} kg</div>
+          </div>
+          <div class="summary-box">
+            <div class="summary-lbl">IMT (171 cm)</div>
+            <div class="summary-val" style="color:var(--purple)">${bmi}</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <label class="label">Catat Berat Badan Hari Ini (kg)</label>
+          <div class="row">
+            <input id="wInput" type="text" inputmode="decimal" placeholder="Contoh: 51,4" style="flex:1;" />
+            <button class="btn btn-primary" id="btnSaveWeight" style="flex:0 0 auto;padding:11px 18px;">Simpan</button>
+          </div>
+        </div>
+
+        ${renderSvgChart(points)}
+
+        <div class="section-title">Riwayat Timbangan</div>
+        ${[...store.weights].reverse().slice(0, 14).map((w) => `
+          <div class="history-row">
+            <span style="color:#CBD5E1">${formatShortDate(w.date)}</span>
+            <strong style="font-size:14px">${w.weight.toFixed(1)} kg</strong>
+            <button class="icon-btn" data-del-weight="${w.date}" title="Hapus">✕</button>
+          </div>
+        `).join('')}
+      `;
+    }
+
+    function renderHealth() {
+      const h = getTodayData().health;
+      return `
+        <div class="info-note">
+          Fokus ke konsistensi kalori dan hemat tenaga. Cukup aktivitas ringan sesuai kondisi tubuh—hindari beban berat yang membebani pen T9–T10.
+        </div>
+
+        <div class="card">
+          <label class="label">Durasi Tidur Kemarin/Hari Ini</label>
+          <div class="stepper">
+            <button class="step-btn" id="sleepMinus">−</button>
+            <span class="step-val">${h.sleepHours.toFixed(1)} jam</span>
+            <button class="step-btn" id="sleepPlus">+</button>
+          </div>
+
+          <label class="label">Level Energi (1 = Drop, 5 = Segar)</label>
+          <div class="energy-grid">
+            ${[1, 2, 3, 4, 5].map((n) => `<button class="energy-btn ${h.energy === n ? 'active' : ''}" data-energy="${n}">${n}</button>`).join('')}
+          </div>
+
+          <label class="label">Tekstur BAB</label>
+          <div class="chips-wrap">
+            ${STOOL_OPTIONS.map((o) => `<button class="chip ${h.stool === o.key ? 'active' : ''}" data-stool="${o.key}">${o.label}</button>`).join('')}
+          </div>
+
+          <label class="label">Pantauan Gejala Harian</label>
+          <div class="chips-wrap">
+            ${SYMPTOMS.map((s) => `<button class="chip ${h.symptoms.includes(s) ? 'danger' : ''}" data-sym="${esc(s)}">${esc(s)}</button>`).join('')}
+          </div>
+
+          <label class="label">Catatan Singkat</label>
+          <textarea id="healthNote" rows="2" placeholder="Contoh: begadang tugas, nafsu makan lumayan">${esc(h.note || '')}</textarea>
+        </div>
+
+        <button class="btn btn-emerald mb-8" id="btnShare">📤 Bagikan / Salin Rekap 7 Hari</button>
+        <div class="row">
+          <button class="btn btn-secondary" id="btnBackup">💾 Backup JSON</button>
+          <button class="btn btn-secondary" id="btnRestore">📂 Restore JSON</button>
+        </div>
+      `;
+    }
+
+    function bindEvents() {
+      const day = getTodayData();
+
+      if (currentTab === 'today') {
+        document.getElementById('btnWake').onclick = () => {
+          day.wakeAnchorIso = new Date().toISOString();
+          saveStore();
+          showToast('Jadwal makan adaptif disusun dari jam bangun sekarang.');
+          render();
+        };
+        document.getElementById('btnIcs').onclick = downloadIcsSchedule;
+        document.querySelectorAll('[data-fill-slot]').forEach((btn) => {
+          btn.onclick = () => {
+            selectedSlotId = btn.dataset.fillSlot;
+            switchTab('add');
+          };
+        });
+        document.querySelectorAll('[data-del-meal]').forEach((btn) => {
+          btn.onclick = () => {
+            day.meals = day.meals.filter((m) => m.id !== btn.dataset.delMeal);
+            saveStore();
+            render();
+          };
+        });
+      }
+
+      if (currentTab === 'add') {
+        document.querySelectorAll('[data-slot]').forEach((b) => {
+          b.onclick = () => { selectedSlotId = b.dataset.slot; render(); };
+        });
+        document.querySelectorAll('[data-cat]').forEach((b) => {
+          b.onclick = () => { filterCat = b.dataset.cat; render(); };
+        });
+        const allPresets = [...store.customPresets, ...DEFAULT_PRESETS];
+        document.querySelectorAll('[data-preset]').forEach((card) => {
+          card.onclick = () => {
+            const p = allPresets.find((x) => x.id === card.dataset.preset);
+            if (!p) return;
+            day.meals.push({
+              id: Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+              slotId: selectedSlotId,
+              name: p.name,
+              kcal: p.kcal,
+              protein: p.protein,
+              price: p.price,
+              time: formatTime(new Date())
+            });
+            saveStore();
+            const slotName = MEAL_SLOTS.find((s) => s.id === selectedSlotId)?.label || '';
+            showToast(`+${p.kcal} kkal masuk ke ${slotName}`);
+          };
+        });
+
+        const readManual = () => {
+          const name = document.getElementById('mName').value.trim();
+          const kcal = parseFloat(document.getElementById('mKcal').value.replace(',', '.'));
+          const protein = parseFloat(document.getElementById('mProt').value.replace(',', '.')) || 0;
+          const price = parseFloat(document.getElementById('mPrice').value.replace(',', '.')) || 0;
+          if (!name || !Number.isFinite(kcal) || kcal <= 0) {
+            showToast('Isi nama makanan dan kalori yang valid.');
+            return null;
+          }
+          return { name, kcal: Math.round(kcal), protein: Math.round(protein), price: Math.round(price) };
+        };
+
+        document.getElementById('btnAddManual').onclick = () => {
+          const item = readManual();
+          if (!item) return;
+          day.meals.push({
+            id: Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+            slotId: selectedSlotId,
+            ...item,
+            time: formatTime(new Date())
+          });
+          saveStore();
+          showToast(`"${item.name}" dicatat!`);
+          render();
+        };
+
+        document.getElementById('btnSavePreset').onclick = () => {
+          const item = readManual();
+          if (!item) return;
+          store.customPresets.unshift({
+            id: 'c_' + Date.now(),
+            category: 'utama',
+            note: 'Menu simpanan pribadi',
+            ...item
+          });
+          saveStore();
+          showToast(`"${item.name}" disimpan ke daftar 1-Tap!`);
+          render();
+        };
+      }
+
+      if (currentTab === 'progress') {
+        document.getElementById('btnSaveWeight').onclick = () => {
+          const val = parseFloat(document.getElementById('wInput').value.replace(',', '.'));
+          if (!Number.isFinite(val) || val < 30 || val > 150) {
+            showToast('Masukkan berat valid (contoh: 51,4).');
+            return;
+          }
+          const rounded = Number(val.toFixed(1));
+          const key = getTodayKey();
+          store.weights = store.weights.filter((w) => w.date !== key);
+          store.weights.push({ date: key, weight: rounded });
+          store.weights.sort((a, b) => a.date.localeCompare(b.date));
+          saveStore();
+          showToast(`Berat ${rounded} kg tersimpan.`);
+          render();
+        };
+        document.querySelectorAll('[data-del-weight]').forEach((btn) => {
+          btn.onclick = () => {
+            store.weights = store.weights.filter((w) => w.date !== btn.dataset.delWeight);
+            saveStore();
+            render();
+          };
+        });
+      }
+
+      if (currentTab === 'health') {
+        document.getElementById('sleepMinus').onclick = () => {
+          day.health.sleepHours = Math.max(0, day.health.sleepHours - 0.5);
+          saveStore(); render();
+        };
+        document.getElementById('sleepPlus').onclick = () => {
+          day.health.sleepHours = Math.min(14, day.health.sleepHours + 0.5);
+          saveStore(); render();
+        };
+        document.querySelectorAll('[data-energy]').forEach((b) => {
+          b.onclick = () => { day.health.energy = Number(b.dataset.energy); saveStore(); render(); };
+        });
+        document.querySelectorAll('[data-stool]').forEach((b) => {
+          b.onclick = () => { day.health.stool = b.dataset.stool; saveStore(); render(); };
+        });
+        document.querySelectorAll('[data-sym]').forEach((b) => {
+          b.onclick = () => {
+            const s = b.dataset.sym;
+            if (day.health.symptoms.includes(s)) {
+              day.health.symptoms = day.health.symptoms.filter((x) => x !== s);
+            } else {
+              day.health.symptoms.push(s);
+            }
+            saveStore(); render();
+          };
+        });
+        document.getElementById('healthNote').oninput = (e) => {
+          day.health.note = e.target.value;
+          saveStore();
+        };
+        document.getElementById('btnShare').onclick = async () => {
+          const keys = Object.keys(store.days).sort().slice(-7);
+          const rows = keys.map((k) => store.days[k]);
+          const avgKcal = rows.length ? Math.round(rows.reduce((s, d) => s + d.meals.reduce((a, b) => a + b.kcal, 0), 0) / rows.length) : 0;
+          const avgProt = rows.length ? Math.round(rows.reduce((s, d) => s + d.meals.reduce((a, b) => a + b.protein, 0), 0) / rows.length) : 0;
+          const avgRp = rows.length ? Math.round(rows.reduce((s, d) => s + d.meals.reduce((a, b) => a + b.price, 0), 0) / rows.length) : 0;
+          const avgSleep = rows.length ? (rows.reduce((s, d) => s + d.health.sleepHours, 0) / rows.length).toFixed(1) : '-';
+          const syms = [...new Set(rows.flatMap((d) => d.health.symptoms))];
+          const ma = computeMA7(store.weights);
+          const lastMa = ma.length ? ma[ma.length - 1].ma7.toFixed(1) : '-';
+          const text = [
+            `Rekap BB Tracker (${rows.length} hari)`,
+            `Rata-rata BB 7 hari: ${lastMa} kg (Target ${CONFIG.targetWeight} kg)`,
+            `Rata-rata kalori: ${avgKcal} kkal/hari | Protein: ${avgProt} g/hari`,
+            `Rata-rata pengeluaran makan: ${formatRp(avgRp)}/hari`,
+            `Rata-rata tidur: ${avgSleep} jam/hari`,
+            `Gejala ditandai: ${syms.length ? syms.join(', ') : 'Tidak ada'}`
+          ].join('\n');
+          if (navigator.share) {
+            try { await navigator.share({ title: 'Rekap BB Tracker', text }); return; } catch (e) {}
+          }
+          if (navigator.clipboard) {
+            await navigator.clipboard.writeText(text);
+            showToast('Rekap 7 hari disalin ke clipboard.');
+          } else {
+            alert(text);
+          }
+        };
+        document.getElementById('btnBackup').onclick = () => {
+          const blob = new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `bb-tracker-backup-${getTodayKey()}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('File backup JSON berhasil diunduh.');
+        };
+        document.getElementById('btnRestore').onclick = () => {
+          document.getElementById('importInput').click();
+        };
+      }
+    }
+
+    document.getElementById('importInput').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (parsed && typeof parsed === 'object' && parsed.days && parsed.weights) {
+            store = {
+              days: parsed.days,
+              weights: parsed.weights,
+              customPresets: parsed.customPresets || []
+            };
+            saveStore();
+            showToast('Data backup berhasil dipulihkan!');
+            render();
+          } else {
+            showToast('Format file backup tidak sesuai.');
+          }
+        } catch {
+          showToast('Gagal membaca file JSON.');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+
+    function switchTab(t) {
+      currentTab = t;
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.tab === t);
+      });
+      render();
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((b) => {
+      b.onclick = () => switchTab(b.dataset.tab);
+    });
+
+    function render() {
+      document.getElementById('headerSub').textContent = `${formatShortDate(getTodayKey())} • Target ${CONFIG.targetWeight} kg`;
+      const main = document.getElementById('mainContent');
+      if (currentTab === 'today') main.innerHTML = renderToday();
+      else if (currentTab === 'add') main.innerHTML = renderAdd();
+      else if (currentTab === 'progress') main.innerHTML = renderProgress();
+      else main.innerHTML = renderHealth();
+      bindEvents();
+    }
+
+    render();
+  </script>
+</body>
+</html>
